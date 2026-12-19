@@ -9,7 +9,7 @@ Unlock characters, cosmetics, items, add-ons and perks, manage different profile
 ## Latest Release
 
 **Version:** `5.0.0.5`
-**Download:** [Latest Release](#)
+- **Download:** [Latest Release](https://github.com/DBD-DLCUnlocker/.github/releases/)
 - Updated application interface
 - Improved platform detection
 - General stability and compatibility improvements
